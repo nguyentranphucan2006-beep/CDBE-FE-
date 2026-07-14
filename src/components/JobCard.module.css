@@ -1,0 +1,33 @@
+/* Thẻ việc làm: viền rất nhạt + đổ bóng nhẹ để tạo chiều sâu,
+   thay vì viền "khô" mặc định của Bootstrap card */
+.card {
+  border-color: var(--border) !important;
+  cursor: pointer;
+  transition: box-shadow 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+}
+.card:hover {
+  box-shadow: 0 10px 28px rgba(11,40,24,0.10) !important;
+  transform: translateY(-3px);
+  border-color: rgba(0,177,79,0.25) !important;
+}
+
+.logo {
+  width: 42px; height: 42px; border-radius: 10px; flex-shrink: 0;
+  background: var(--accent-light); display: flex; align-items: center; justify-content: center;
+  font-size: 19px;
+}
+
+.title {
+  font-size: 15px; font-weight: 700; color: var(--navy); line-height: 1.35;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.company { font-size: 12.5px; color: var(--text-mid); margin-top: 2px; }
+
+.salary { font-size: 13.5px; font-weight: 700; color: var(--accent); }
+
+.metaList { font-size: 12px; color: var(--muted); }
+.metaItem { display: block; }
+
+.badge { font-size: 11px; font-weight: 600; padding: 5px 10px; }
+
+.applyBtn { font-weight: 600; }

@@ -1,0 +1,117 @@
+.page { padding: 32px 24px; }
+.inner { max-width: 1000px; margin: 0 auto; display: flex; gap: 24px; align-items: flex-start; }
+
+/* Left */
+.left { width: 260px; flex-shrink: 0; position: sticky; top: 92px; }
+.profileCard {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+.coverBg {
+  height: 80px;
+  background: linear-gradient(135deg, #0B2818 0%, #14351F 100%);
+}
+.avatarWrap { padding: 0 20px; margin-top: -32px; margin-bottom: 12px; }
+.avatar {
+  width: 64px; height: 64px; border-radius: 50%;
+  background: var(--accent); color: #fff;
+  font-size: 22px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  border: 3px solid #fff; box-shadow: var(--shadow-sm);
+}
+.profileInfo { padding: 0 20px 16px; }
+.profileName { font-size: 16px; font-weight: 700; color: var(--navy); margin-bottom: 3px; }
+.profileEmail { font-size: 12px; color: var(--muted); margin-bottom: 10px; }
+.roleBadge {
+  display: inline-block; padding: 3px 10px;
+  background: var(--accent-light); color: var(--accent);
+  border-radius: 40px; font-size: 11px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.06em;
+}
+.profileStats {
+  display: flex; justify-content: space-around; align-items: center;
+  padding: 16px 20px; border-top: 1px solid var(--border);
+}
+.statItem { text-align: center; }
+.statNum { font-size: 18px; font-weight: 700; color: var(--navy); }
+.statLabel { font-size: 11px; color: var(--muted); margin-top: 2px; }
+.statDivider { width: 1px; height: 28px; background: var(--border); }
+
+.logoutBtn {
+  width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 13px; background: none;
+  border: none; border-top: 1px solid var(--border);
+  color: var(--muted); font-size: 13px; font-weight: 500;
+  cursor: pointer; transition: all 0.15s;
+}
+.logoutBtn:hover { color: var(--danger); background: var(--danger-light); }
+
+/* Right */
+.right { flex: 1; display: flex; flex-direction: column; gap: 20px; }
+.section {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+.sectionTitle { font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 18px; }
+
+.infoGrid { display: flex; flex-direction: column; gap: 0; }
+.infoRow {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 0; border-bottom: 1px solid var(--border);
+}
+.infoRow:last-child { border-bottom: none; }
+.infoLabel {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; color: var(--muted); font-weight: 500;
+}
+.infoValue { font-size: 13px; color: var(--navy); font-weight: 500; text-align: right; }
+.infoMono { font-family: monospace; font-size: 11px; color: var(--muted); max-width: 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.infoBadge {
+  padding: 3px 10px; background: var(--success-light);
+  color: var(--success); border-radius: 40px;
+  font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;
+}
+
+.tokenBox {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 14px;
+}
+.tokenLabel {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 12px; font-weight: 600; color: var(--text-mid);
+  margin-bottom: 10px;
+}
+.tokenBadge {
+  margin-left: auto;
+  padding: 2px 8px; background: var(--success-light);
+  color: var(--success); border-radius: 40px; font-size: 11px; font-weight: 500;
+}
+.tokenValue {
+  font-family: monospace; font-size: 11px; color: var(--muted);
+  word-break: break-all; line-height: 1.8;
+}
+
+.emptyActivity {
+  display: flex; flex-direction: column; align-items: center;
+  padding: 32px; text-align: center; color: var(--muted);
+  gap: 12px; font-size: 13px;
+}
+.emptyActivityIcon { font-size: 32px; }
+
+.activityList { display: flex; flex-direction: column; gap: 2px; }
+.activityItem {
+  display: flex; align-items: flex-start; gap: 12px;
+  padding: 12px 4px; border-bottom: 1px solid var(--border);
+}
+.activityItem:last-child { border-bottom: none; }
+.activityIcon { font-size: 16px; flex-shrink: 0; margin-top: 1px; }
+.activityBody { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.activityMsg { font-size: 13.5px; color: var(--text); line-height: 1.5; }
+.activityTime { font-size: 11.5px; color: var(--muted); }
+
+@media (max-width: 700px) {
+  .inner { flex-direction: column; }
+  .left { width: 100%; position: static; }
+}

@@ -1,0 +1,74 @@
+/* ============================================================
+   Ghi đè biến CSS của Bootstrap 5 để mang bản sắc riêng của
+   TopJob.vn, tránh cảm giác "mặc định Bootstrap".
+   File này PHẢI được import SAU bootstrap.min.css.
+   ============================================================ */
+
+:root {
+  --bs-primary: #00B14F;
+  --bs-primary-rgb: 0, 177, 79;
+  --bs-secondary: #4B5D53;
+  --bs-success: #059669;
+  --bs-danger: #DC2626;
+  --bs-warning: #D97706;
+  --bs-body-color: #14251C;
+  --bs-body-bg: #F5F7F6;
+  --bs-link-color: #00B14F;
+  --bs-link-hover-color: #009543;
+  --bs-border-color: #E1E8E4;
+
+  --bs-border-radius: 10px;
+  --bs-border-radius-sm: 6px;
+  --bs-border-radius-lg: 14px;
+  --bs-border-radius-xl: 18px;
+
+  --bs-font-sans-serif: 'Inter', system-ui, -apple-system, sans-serif;
+  --bs-box-shadow: 0 1px 3px rgba(11,40,24,0.08), 0 1px 2px rgba(11,40,24,0.04);
+  --bs-box-shadow-sm: 0 1px 2px rgba(11,40,24,0.06);
+  --bs-box-shadow-lg: 0 12px 32px rgba(11,40,24,0.12);
+}
+
+/* Nút chính: xanh lá thương hiệu thay vì xanh dương mặc định */
+.btn-primary {
+  --bs-btn-bg: #00B14F;
+  --bs-btn-border-color: #00B14F;
+  --bs-btn-hover-bg: #009543;
+  --bs-btn-hover-border-color: #009543;
+  --bs-btn-active-bg: #009543;
+  --bs-btn-active-border-color: #009543;
+  --bs-btn-disabled-bg: #00B14F;
+  --bs-btn-disabled-border-color: #00B14F;
+  --bs-btn-focus-shadow-rgb: 0, 177, 79;
+  font-weight: 600;
+  letter-spacing: -0.1px;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #00B14F;
+  --bs-btn-border-color: #00B14F;
+  --bs-btn-hover-bg: #00B14F;
+  --bs-btn-hover-border-color: #00B14F;
+  --bs-btn-active-bg: #009543;
+  --bs-btn-active-border-color: #009543;
+  font-weight: 600;
+}
+
+/* Bo tròn nút dạng pill mềm mại hơn mặc định, không vuông vức "khô" */
+.btn { border-radius: 8px; }
+.btn-pill { border-radius: 999px; }
+
+/* Bỏ cảm giác "khung xanh dương mặc định" khi input được focus */
+.form-control:focus, .form-select:focus {
+  border-color: #00B14F;
+  box-shadow: 0 0 0 3px rgba(0,177,79,0.12);
+}
+
+/* Card mềm mại, viền rất nhạt, đổ bóng nhẹ tạo chiều sâu thay vì viền cứng mặc định */
+.card {
+  border: 1px solid var(--bs-border-color);
+  border-radius: var(--bs-border-radius-lg);
+  box-shadow: var(--bs-box-shadow-sm);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.navbar { --bs-navbar-brand-font-size: 1.15rem; }

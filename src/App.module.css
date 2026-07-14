@@ -1,0 +1,144 @@
+.app { display: flex; flex-direction: column; min-height: 100vh; }
+
+.header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 200;
+  box-shadow: var(--shadow-sm);
+}
+.headerInner {
+  max-width: 1200px; margin: 0 auto;
+  padding: 0 24px; height: 64px;
+  display: flex; align-items: center; gap: 32px;
+}
+
+.logo { display: flex; align-items: center; gap: 9px; text-decoration: none; cursor: default; }
+.logoMark {
+  width: 34px; height: 34px; border-radius: 9px; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-hover) 100%);
+  color: #fff; font-size: 13px; font-weight: 800; letter-spacing: -0.3px;
+  display: flex; align-items: center; justify-content: center;
+}
+.logoText { font-size: 19px; font-weight: 800; color: var(--navy); letter-spacing: -0.5px; }
+.logoAccent { color: var(--accent); }
+
+.nav { display: flex; gap: 4px; flex: 1; }
+.navBtn {
+  padding: 7px 16px; border: none; background: none;
+  color: var(--text-mid); font-size: 14px; font-weight: 500;
+  border-radius: var(--radius-sm); cursor: pointer; transition: all 0.15s;
+}
+.navBtn:hover { background: var(--surface2); color: var(--navy); }
+.navActive { background: var(--accent-light); color: var(--accent); font-weight: 700; }
+
+.headerRight { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+
+.registerBtn {
+  font-family: var(--font); font-size: 13.5px; font-weight: 700; color: var(--accent);
+  background: var(--white); border: 1.5px solid var(--accent); border-radius: 999px;
+  padding: 8px 20px; cursor: pointer; transition: all 0.15s;
+}
+.registerBtn:hover { background: var(--accent-light); }
+.loginBtn {
+  font-family: var(--font); font-size: 13.5px; font-weight: 700; color: #fff;
+  background: var(--accent); border: 1.5px solid var(--accent); border-radius: 999px;
+  padding: 8px 20px; cursor: pointer; transition: all 0.15s;
+}
+.loginBtn:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+
+.userChip {
+  display: flex; align-items: center; gap: 8px;
+  padding: 5px 12px 5px 5px;
+  background: var(--surface2); border-radius: 40px;
+  cursor: pointer; transition: background 0.15s;
+}
+.userChip:hover { background: var(--border); }
+.userAvatar {
+  width: 30px; height: 30px; border-radius: 50%;
+  background: var(--accent); color: #fff;
+  font-size: 13px; font-weight: 600;
+  display: flex; align-items: center; justify-content: center;
+}
+.userName { font-size: 13px; font-weight: 500; color: var(--navy); max-width: 120px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.roleTag {
+  padding: 2px 7px; background: var(--accent); color: #fff;
+  border-radius: 4px; font-size: 10px; font-weight: 700;
+  letter-spacing: 0.03em;
+}
+.roleTagGreen {
+  padding: 2px 7px; background: var(--success); color: #fff;
+  border-radius: 4px; font-size: 10px; font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.logoutBtn {
+  padding: 7px 16px; background: none;
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  color: var(--text-mid); font-size: 13px; font-weight: 500;
+  cursor: pointer; transition: all 0.15s;
+}
+.logoutBtn:hover { border-color: var(--danger); color: var(--danger); background: var(--danger-light); }
+
+.main { flex: 1; }
+
+.footer { margin-top: 56px; }
+
+.footerTop {
+  background: linear-gradient(135deg, #0B2818 0%, #14351F 100%);
+  padding: 48px 24px 36px;
+}
+.footerInner {
+  max-width: 1200px; margin: 0 auto;
+  display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr 1fr; gap: 28px;
+}
+
+.footerBrandCol { display: flex; flex-direction: column; gap: 14px; padding-right: 12px; }
+.footerLogo { display: flex; align-items: center; gap: 9px; }
+.footerLogoMark {
+  width: 30px; height: 30px; border-radius: 8px; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-hover) 100%);
+  color: #fff; font-size: 12px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+}
+.footerLogoText { font-size: 17px; font-weight: 800; color: #fff; letter-spacing: -0.4px; }
+.footerLogoAccent { color: var(--accent); }
+.footerDesc { font-size: 12.5px; color: rgba(255,255,255,0.55); line-height: 1.7; }
+.footerSocial { display: flex; gap: 8px; margin-top: 4px; }
+.socialBtn {
+  width: 32px; height: 32px; border-radius: 50%;
+  background: rgba(255,255,255,0.08); color: rgba(255,255,255,0.8);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 700; text-decoration: none;
+  transition: background 0.15s;
+}
+.socialBtn:hover { background: var(--accent); color: #fff; }
+
+.footerCol { display: flex; flex-direction: column; gap: 11px; min-width: 0; }
+.footerColTitle {
+  font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;
+  color: rgba(255,255,255,0.9); margin-bottom: 4px;
+}
+.footerLink {
+  font-family: var(--font); font-size: 13px; text-align: left;
+  color: rgba(255,255,255,0.6); background: none; border: none; padding: 0;
+  cursor: pointer; text-decoration: none; width: fit-content;
+  transition: color 0.15s;
+}
+.footerLink:hover { color: var(--accent); }
+.footerContactItem { font-size: 12.5px; color: rgba(255,255,255,0.6); }
+
+.footerBottom {
+  background: #081A10; padding: 16px 24px;
+}
+.footerBottomInner {
+  max-width: 1200px; margin: 0 auto;
+  color: rgba(255,255,255,0.45); font-size: 12px; text-align: center;
+}
+
+@media (max-width: 860px) {
+  .footerInner { grid-template-columns: 1fr 1fr; }
+  .footerBrandCol { grid-column: 1 / -1; padding-right: 0; }
+}
+@media (max-width: 480px) {
+  .footerInner { grid-template-columns: 1fr; }
+}

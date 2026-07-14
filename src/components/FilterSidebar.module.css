@@ -1,0 +1,17 @@
+.sidebar { position: sticky; top: 84px; }
+
+.groupTitle {
+  font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px;
+  color: var(--muted); margin-bottom: 8px;
+}
+
+.option {
+  border: none; background: none; color: var(--text-mid);
+  padding: 7px 10px; border-radius: 8px; font-size: 13.5px; font-weight: 500;
+}
+.option:hover { background: var(--surface2); color: var(--navy); }
+.optionActive, .optionActive:hover {
+  background: var(--accent-light); color: var(--accent); font-weight: 700;
+}
+
+.clearBtn { --bs-btn-color: var(--muted); --bs-btn-border-color: var(--border); font-weight: 600; }

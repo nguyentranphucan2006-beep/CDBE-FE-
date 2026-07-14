@@ -1,0 +1,122 @@
+.page { min-height: 100vh; display: flex; flex-direction: column; }
+.inner { max-width: 1140px; margin: 0 auto; width: 100%; padding: 0 32px; }
+
+/* HERO */
+.hero {
+  padding: 72px 32px 56px;
+  background: radial-gradient(ellipse 80% 55% at 50% -5%, rgba(0,200,150,0.11) 0%, transparent 65%);
+  text-align: center;
+}
+.heroInner { max-width: 720px; margin: 0 auto; }
+.heroBadge {
+  display: inline-block; background: var(--accent-dim); border: 1px solid rgba(0,200,150,0.3);
+  color: var(--accent); font-size: 13px; font-weight: 600; padding: 6px 14px;
+  border-radius: 20px; margin-bottom: 22px;
+}
+.heroTitle { font-size: clamp(32px, 5vw, 52px); font-weight: 800; line-height: 1.12; letter-spacing: -1.5px; color: var(--text); margin-bottom: 14px; }
+.heroAccent { color: var(--accent); }
+.heroSub { font-size: 16px; color: var(--text2); margin-bottom: 32px; line-height: 1.6; }
+
+.searchBar {
+  display: flex; gap: 0; background: var(--surface); border: 1.5px solid var(--border2);
+  border-radius: 14px; overflow: hidden; margin-bottom: 20px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.3);
+}
+.searchMain { flex: 1; display: flex; align-items: center; padding: 0 16px; }
+.searchIcon { font-size: 16px; margin-right: 10px; flex-shrink: 0; }
+.searchInput {
+  flex: 1; background: none; border: none; outline: none;
+  color: var(--text); font-size: 15px; font-family: var(--font); padding: 15px 0;
+}
+.searchInput::placeholder { color: var(--muted); }
+.searchSelect {
+  background: var(--surface2); border: none; border-left: 1px solid var(--border2);
+  color: var(--text2); font-size: 13px; padding: 0 16px; cursor: pointer;
+  font-family: var(--font); min-width: 170px; outline: none;
+}
+.searchSelect option { background: var(--surface2); }
+.searchBtn {
+  background: var(--accent); color: #0b1a14; border: none;
+  padding: 0 28px; font-size: 15px; font-weight: 700; cursor: pointer;
+  transition: background 0.18s; white-space: nowrap; font-family: var(--font);
+}
+.searchBtn:hover { background: var(--accent-hover); }
+
+.heroStats { display: flex; justify-content: center; gap: 28px; font-size: 13px; color: var(--text2); flex-wrap: wrap; }
+.heroStats b { color: var(--text); }
+
+/* CATEGORIES */
+.catSection { padding: 48px 0 40px; }
+.sectionTitle { font-size: 22px; font-weight: 800; color: var(--text); margin-bottom: 6px; letter-spacing: -0.3px; }
+.sectionSub { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
+.catGrid { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.catChip {
+  padding: 8px 18px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 24px; font-size: 13px; color: var(--text2); font-weight: 500;
+  cursor: pointer; transition: all 0.18s; font-family: var(--font);
+}
+.catChip:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); }
+.catChipActive { border-color: var(--accent) !important; color: var(--accent) !important; background: var(--accent-dim) !important; font-weight: 700; }
+
+/* LIST */
+.listSection { padding: 0 0 60px; flex: 1; }
+.listHeader { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 24px; flex-wrap: wrap; gap: 12px; }
+.filterRow { display: flex; align-items: center; gap: 10px; }
+.filterSelect {
+  background: var(--surface); border: 1px solid var(--border);
+  color: var(--text); font-size: 13px; padding: 8px 14px; border-radius: 9px;
+  cursor: pointer; font-family: var(--font); outline: none; transition: border-color 0.18s;
+}
+.filterSelect:focus { border-color: var(--accent); }
+.filterSelect option { background: var(--surface); }
+.clearBtn {
+  padding: 8px 14px; background: none; border: 1px solid var(--border);
+  color: var(--muted); border-radius: 9px; font-size: 12px; cursor: pointer;
+  transition: all 0.18s; font-family: var(--font);
+}
+.clearBtn:hover { border-color: var(--danger); color: var(--danger); }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+.skeleton {
+  height: 190px; border-radius: 16px;
+  background: linear-gradient(90deg, var(--surface) 25%, var(--surface2) 50%, var(--surface) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+}
+@keyframes shimmer { 0%{background-position:200% 0} 100%{background-position:-200% 0} }
+
+.empty { text-align: center; padding: 80px 20px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.emptyIcon { font-size: 44px; }
+.emptyTitle { font-size: 18px; font-weight: 700; color: var(--text); }
+.emptySub { font-size: 14px; color: var(--muted); }
+.clearBtn2 {
+  margin-top: 8px; padding: 10px 24px; background: var(--surface); border: 1px solid var(--border2);
+  color: var(--text); border-radius: 10px; font-size: 14px; cursor: pointer;
+  transition: all 0.18s; font-family: var(--font);
+}
+.clearBtn2:hover { border-color: var(--accent); color: var(--accent); }
+
+/* CTA */
+.ctaSection { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 48px 32px; }
+.ctaInner { max-width: 1140px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+.ctaLeft h2 { font-size: 24px; font-weight: 800; color: var(--text); margin-bottom: 8px; }
+.ctaLeft p { font-size: 14px; color: var(--text2); }
+.ctaBtn {
+  padding: 14px 32px; background: var(--accent); color: #0b1a14;
+  border: none; border-radius: 12px; font-size: 15px; font-weight: 700;
+  cursor: pointer; transition: background 0.18s; white-space: nowrap; font-family: var(--font);
+}
+.ctaBtn:hover { background: var(--accent-hover); }
+
+/* FOOTER */
+.footer { text-align: center; padding: 28px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
+.fBrand { font-size: 16px; font-weight: 700; color: var(--text); }
+
+@media (max-width: 640px) {
+  .hero { padding: 48px 16px 36px; }
+  .inner { padding: 0 16px; }
+  .searchBar { flex-direction: column; border-radius: 14px; }
+  .searchSelect { border-left: none; border-top: 1px solid var(--border2); min-width: unset; padding: 12px 16px; }
+  .searchBtn { padding: 14px; border-radius: 0; }
+  .ctaSection { padding: 36px 16px; }
+}

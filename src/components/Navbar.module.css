@@ -1,0 +1,49 @@
+.navbar {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0;
+  z-index: 100;
+}
+
+.brand {
+  display: flex; align-items: center; gap: 9px;
+  font-size: 19px; font-weight: 800; color: var(--navy); letter-spacing: -0.5px;
+  cursor: default;
+}
+.brandMark {
+  width: 32px; height: 32px; border-radius: 9px; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--bs-primary) 0%, #009543 100%);
+  color: #fff; font-size: 12px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+}
+.brandAccent { color: var(--bs-primary); }
+
+.navLinks { flex-wrap: wrap; }
+.navBtn {
+  --bs-btn-color: var(--text-mid);
+  --bs-btn-hover-bg: var(--surface2);
+  --bs-btn-hover-color: var(--navy);
+  border: none; font-weight: 500; font-size: 13.5px; border-radius: 8px;
+}
+.navActive, .navActive:hover {
+  background: var(--accent-light) !important; color: var(--bs-primary) !important; font-weight: 700;
+}
+
+.right { flex-shrink: 0; }
+
+.userChip {
+  display: flex; align-items: center; gap: 8px; padding: 4px 10px 4px 4px;
+  border-radius: 999px; background: var(--surface2); cursor: pointer;
+}
+.userAvatar {
+  width: 28px; height: 28px; border-radius: 50%; background: var(--bs-primary); color: #fff;
+  font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+}
+.userName { font-size: 13px; font-weight: 600; color: var(--navy); max-width: 120px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.roleTag { background: var(--warning-light); color: var(--warning); font-size: 10px; }
+.roleTagGreen { background: var(--accent-light); color: var(--bs-primary); font-size: 10px; }
+
+.logoutBtn { --bs-btn-color: var(--muted); --bs-btn-border-color: var(--border); font-weight: 600; }
+.logoutBtn:hover { --bs-btn-hover-color: var(--danger); border-color: var(--danger); background: var(--danger-light); }
+
+.pillBtn { border-radius: 999px; font-weight: 700; padding: 6px 18px; }

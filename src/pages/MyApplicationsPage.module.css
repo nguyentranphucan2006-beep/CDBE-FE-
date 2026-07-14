@@ -1,0 +1,123 @@
+.page { padding: 32px 24px; }
+.inner { max-width: 860px; margin: 0 auto; }
+
+.header { margin-bottom: 24px; }
+.title { font-size: 24px; font-weight: 700; color: var(--navy); letter-spacing: -0.5px; margin-bottom: 6px; }
+.sub { font-size: 14px; color: var(--muted); }
+
+.errorBox {
+  padding: 12px 16px; background: var(--danger-light);
+  border: 1px solid rgba(220,38,38,0.2); border-radius: var(--radius);
+  color: var(--danger); font-size: 13px; margin-bottom: 20px;
+}
+
+.loading { display: flex; flex-direction: column; gap: 12px; }
+.skeleton {
+  height: 96px; border-radius: var(--radius-lg);
+  background: linear-gradient(90deg, var(--surface2) 25%, var(--border) 50%, var(--surface2) 75%);
+  background-size: 200% 100%; animation: shimmer 1.4s infinite;
+}
+@keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+
+.empty { text-align: center; padding: 60px 24px; }
+.emptyIcon { font-size: 40px; margin-bottom: 14px; }
+.emptyTitle { font-size: 16px; font-weight: 600; color: var(--navy); margin-bottom: 8px; }
+.emptyText { font-size: 13px; color: var(--muted); }
+
+/* Summary stats */
+.summary { display: flex; gap: 14px; margin-bottom: 24px; }
+.statBox {
+  flex: 1; text-align: center; padding: 16px;
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);
+}
+.statNum { font-size: 26px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+.statLabel { font-size: 12px; color: var(--muted); }
+
+/* Application list */
+.list { display: flex; flex-direction: column; gap: 12px; }
+
+.card {
+  display: flex; align-items: flex-start; gap: 16px;
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 18px 20px;
+  box-shadow: var(--shadow-sm); transition: border-color 0.15s;
+}
+.card:hover { border-color: var(--border-hover); }
+
+.cardLeft { flex-shrink: 0; }
+.jobIcon {
+  width: 46px; height: 46px; border-radius: var(--radius);
+  background: var(--accent-light); color: var(--accent);
+  font-size: 18px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px solid rgba(0,177,79,0.15);
+}
+
+.cardBody { flex: 1; min-width: 0; }
+.cardTop { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 8px; }
+.jobTitle { font-size: 14px; font-weight: 600; color: var(--navy); margin-bottom: 3px; }
+.jobCompany { font-size: 12px; color: var(--muted); }
+
+.statusBadge {
+  padding: 4px 12px; border-radius: 40px;
+  font-size: 11px; font-weight: 600; white-space: nowrap;
+  flex-shrink: 0; text-transform: uppercase; letter-spacing: 0.04em;
+}
+
+.cardMeta {
+  display: flex; gap: 14px; flex-wrap: wrap;
+  font-size: 12px; color: var(--muted); margin-bottom: 8px;
+}
+
+.coverPreview {
+  font-size: 12px; color: var(--text-mid);
+  background: var(--surface2); border-radius: var(--radius-sm);
+  padding: 8px 12px; border-left: 3px solid var(--accent);
+  font-style: italic;
+}
+
+.interviewBox {
+  margin-top: 10px; padding: 12px 14px;
+  background: var(--accent-light); border: 1px solid rgba(0,177,79,0.25);
+  border-radius: var(--radius-sm); display: flex; flex-direction: column; gap: 8px;
+}
+.interviewBoxTop { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+.interviewBoxTitle { font-size: 12.5px; font-weight: 700; color: var(--navy); flex: 1; }
+.interviewBadge {
+  font-size: 10.5px; font-weight: 700; color: var(--warning);
+  background: var(--warning-light); padding: 2px 8px; border-radius: 999px;
+}
+.interviewBadgeConfirmed { color: var(--success); background: var(--success-light); }
+.interviewBoxMeta { display: flex; gap: 14px; font-size: 12px; color: var(--text-mid); }
+.interviewBoxNote { font-size: 12px; color: var(--text-mid); font-style: italic; }
+.interviewBoxActions { display: flex; gap: 10px; margin-top: 2px; }
+.interviewConfirmBtn {
+  font-family: var(--font); font-size: 12px; font-weight: 700; color: #fff;
+  background: var(--accent); border: none; border-radius: var(--radius-sm);
+  padding: 7px 14px; cursor: pointer;
+}
+.interviewConfirmBtn:hover:not(:disabled) { background: var(--accent-hover); }
+.interviewConfirmBtn:disabled { opacity: 0.6; cursor: not-allowed; }
+.interviewCancelLink {
+  font-family: var(--font); font-size: 12px; font-weight: 600; color: var(--muted);
+  background: none; border: none; cursor: pointer; padding: 7px 4px;
+}
+.interviewCancelLink:hover { color: var(--danger); }
+
+.cardActions { display: flex; align-items: flex-start; flex-shrink: 0; }
+.withdrawBtn {
+  padding: 7px 14px; background: none;
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  color: var(--muted); font-size: 12px; cursor: pointer; transition: all 0.15s;
+  white-space: nowrap;
+}
+.withdrawBtn:hover:not(:disabled) { border-color: var(--danger); color: var(--danger); background: var(--danger-light); }
+.withdrawBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+@media (max-width: 560px) {
+  .card { flex-direction: column; }
+  .cardActions { width: 100%; }
+  .withdrawBtn { width: 100%; text-align: center; }
+  .summary { flex-direction: column; }
+}
